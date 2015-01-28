@@ -1,5 +1,3 @@
-# Notification formatting
-
 These are the available placeholders for the different format strings of the `<text>` element in the [config file][0].
 
 [0]: https://github.com/kria/TfsNotificationRelay/blob/master/TfsNotificationRelay/app.config
