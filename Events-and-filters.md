@@ -23,8 +23,7 @@ Checkin                     | teamProjectCollection, teamProject, teamName, sour
 Event                       | Filters
 ----------------------------|-------------
 RepositoryCreated           | teamProjectCollection, teamProject, teamName, gitRepository
-GitPush                     | teamProjectCollection, teamProject, teamName, gitRepository
-PullRequestCreated          | teamProjectCollection, teamProject, teamName, gitRepository
-PullRequestStatusUpdate     | teamProjectCollection, teamProject, teamName, gitRepository
-PullRequestReviewerVote     | teamProjectCollection, teamProject, teamName, gitRepository
-
+GitPush                     | teamProjectCollection, teamProject, teamName, gitRepository, gitBranch, gitTag
+PullRequestCreated          | teamProjectCollection, teamProject, teamName, gitRepository, gitBranch
+PullRequestStatusUpdate     | teamProjectCollection, teamProject, teamName, gitRepository, gitBranch
+PullRequestReviewerVote     | teamProjectCollection, teamProject, teamName, gitRepository, gitBranch
