@@ -9,6 +9,6 @@ DECLARE @traceId UNIQUEIDENTIFIER = NEWID()
 EXEC prc_CreateTrace @traceId = @traceId, @area = 'TfsNotificationRelay'
 ```
 
-The tracing will then show up under **Application and Services Logs**.
+The tracing will then show up under *Application and Services* Logs.
 
-If logs are not appearing, you should check the main **Application** log for errors.  This is where errors will appear if config files are invalid or the plugin fails to load.
+If logs are not appearing, you should check the main *Application* log for errors.  This is where errors will appear if config files are invalid or the plugin fails to load.
