@@ -2,7 +2,7 @@ TFSNotificationRelay comes with inbuilt tracing for debugging purposes.
 
 ## Enable logging
 
-Run the following SQL on the tfs_configuration database.
+Run the following SQL on the **tfs_configuration** database.
 
 ```sql
 DECLARE @traceId UNIQUEIDENTIFIER = NEWID() 
