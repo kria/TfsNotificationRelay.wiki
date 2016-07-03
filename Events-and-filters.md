@@ -11,6 +11,8 @@ WorkItemChanged             | teamProjectCollection, teamProject, teamName, work
 WorkItemComment             | teamProjectCollection, teamProject, teamName, workItemType, areaPath
 BuildCompleted              | teamProjectCollection, teamProject, teamName, buildDefinition, buildStatuses
 BuildQualityChanged         | teamProjectCollection, teamProject, teamName, buildDefinition, buildStatuses
+ReleaseCreated              | teamProjectCollection, teamProject, teamName, releaseDefinition
+ReleaseEnvironmentCompleted | teamProjectCollection, teamProject, teamName, releaseDefinition, environment, environmentStatuses
 
 ## TFVC
 
@@ -23,6 +25,8 @@ Checkin                     | teamProjectCollection, teamProject, teamName, sour
 Event                       | Filters
 ----------------------------|-------------
 RepositoryCreated           | teamProjectCollection, teamProject, teamName, gitRepository
+RepositoryRenamed           | teamProjectCollection, teamProject, teamName, gitRepository
+RepositoryDeleted           | teamProjectCollection, teamProject, teamName, gitRepository
 GitPush                     | teamProjectCollection, teamProject, teamName, gitRepository, gitBranch, gitTag
 PullRequestCreated          | teamProjectCollection, teamProject, teamName, gitRepository, gitBranch
 PullRequestStatusUpdate     | teamProjectCollection, teamProject, teamName, gitRepository, gitBranch
