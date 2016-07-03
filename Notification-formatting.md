@@ -28,7 +28,7 @@ Parameter                   | Description
 *{authorEmail}*             | Author email
 *{comment}*                 | Commit message truncated on newline or `settings.commentMaxLength`
 
-### buildFormat
+### buildFormat and buildFormat2015
 
 Parameter                   | Description
 ----------------------------|-------------
@@ -171,6 +171,30 @@ Parameter                   | Description
 *{repoUri}*                 | URL of the Git repository that was created
 *{repoName}*                | Name of the Git repository that was created
 *{projectName}*             | Name of team project
+*{projectUrl}*              | URL of the team project
+*{mappedUser}*              | Mapped username of the creator
+
+### repositoryRenamedFormat
+
+Parameter                   | Description
+----------------------------|-------------
+*{teamProjectCollection}*   | Name of the team project collection
+*{repoUri}*                 | URL of the Git repository that was created
+*{repoName}*                | Name of the Git repository that was created
+*{projectName}*             | Name of team project
+*{projectUrl}*              | URL of the team project
+*{mappedUser}*              | Mapped username of the creator
+
+### repositoryDeletedFormat
+
+Parameter                   | Description
+----------------------------|-------------
+*{teamProjectCollection}*   | Name of the team project collection
+*{userName}*                | Username of the creator
+*{displayName}*             | Display name of the creator
+*{repoName}*                | Name of the Git repository that was created
+*{projectName}*             | Name of team project
+*{projectUrl}*              | URL of the team project
 *{mappedUser}*              | Mapped username of the creator
 
 ### commitCommentFormat
@@ -225,3 +249,37 @@ Parameter                   | Description
 *{creatorUserName}*         | Username of the user who checked in the changeset
 *{mappedCreatorUser}*       | Mapped username of the user who checked in the changeset
 *{mappedUser}*              | Mapped username of the commenter
+
+### releaseCreatedFormat
+
+Parameter                   | Description
+----------------------------|-------------
+*{teamProjectCollection}*   | Name of the team project collection
+*{projectName}*             | Name of the team project
+*{releaseDefinition}*       | Name of the release definition
+*{releaseName}*             | Name of the release
+*{releaseReason}*           | Release reason
+*{releaseStatus}*           | Release status
+*{releaseUrl}*              | Release URL
+*{userName}*                | Username of the user who created the release
+*{displayName}*             | Display name of the user who created the release
+*{createdOn}*               | Time the release was created
+*{mappedUser}*              | Mapped username of the user who created the release
+
+### ReleaseEnvironmentCompletedFormat
+
+Parameter                   | Description
+----------------------------|-------------
+*{teamProjectCollection}*   | Name of the team project collection
+*{projectName}*             | Name of the team project
+*{releaseDefinition}*       | Name of the release definition
+*{releaseName}*             | Name of the release
+*{releaseReason}*           | Release reason
+*{releaseStatus}*           | Release status
+*{releaseUrl}*              | Release URL
+*{userName}*                | Username of the user who created the release
+*{displayName}*             | Display name of the user who created the release
+*{createdOn}*               | Time the release was created
+*{mappedUser}*              | Mapped username of the user who created the release
+*{environmentName}*         | Name of the environment released to
+*{environmentStatus}*       | Status of the environment released to
