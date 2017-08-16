@@ -15,7 +15,7 @@ If logs are not appearing, you should check the main *Application* log for error
 
 ## Disable Logging
 
-You need to delete the trace record if you want to disable logging.  You need the GUID of the trace which wyou can get with the following sql.
+You need to delete the trace record if you want to disable logging.  You need the GUID of the trace which you can get with the following sql.
 
 ```sql
 Select * from tbl_trace
